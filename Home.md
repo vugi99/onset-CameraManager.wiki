@@ -1,1 +1,1 @@
-Welcome to the onset-CameraManager wiki!
+[Client Functions](https://github.com/vugi99/onset-CameraManager/wiki/Client-functions)
